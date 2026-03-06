@@ -1,5 +1,6 @@
 #!/bin/bash
-zoomlink='https://us02web.zoom.us/j/131116407?pwd=OFkwZzZWMVhDdlhMTU91K2lOVkQvZz09'
+#zoomlink='https://us02web.zoom.us/j/131116407?pwd=OFkwZzZWMVhDdlhMTU91K2lOVkQvZz09'
+zoomlink='https://meet.korte.co/BELUG'
 year=$1
 echo "### $year Meeting Schedule:"
 echo ""

@@ -16,27 +16,20 @@ starting at 6:30PM.
 We meet in-person at the
 [North Bellevue Community Center](https://parks.bellevuewa.gov/community-centers/north-bellevue-community-center)
 in room D
-and on [Zoom](https://us02web.zoom.us/j/131116407?pwd=OFkwZzZWMVhDdlhMTU91K2lOVkQvZz09)
-
-### 2025 Meeting Schedule:
-
-- Tuesday, December 9th in-person and on [Zoom](https://us02web.zoom.us/j/131116407?pwd=OFkwZzZWMVhDdlhMTU91K2lOVkQvZz09)
-
+and on [Zoom](https://meet.korte.co/BELUG)
 
 ### 2026 Meeting Schedule:
 
-- Tuesday, January 13th in person and on [Zoom](https://us02web.zoom.us/j/131116407?pwd=OFkwZzZWMVhDdlhMTU91K2lOVkQvZz09)
-- Tuesday, February 10th in person and on [Zoom](https://us02web.zoom.us/j/131116407?pwd=OFkwZzZWMVhDdlhMTU91K2lOVkQvZz09)
-- Tuesday, March 10th in person and on [Zoom](https://us02web.zoom.us/j/131116407?pwd=OFkwZzZWMVhDdlhMTU91K2lOVkQvZz09)
-- Tuesday, April 14th in person and on [Zoom](https://us02web.zoom.us/j/131116407?pwd=OFkwZzZWMVhDdlhMTU91K2lOVkQvZz09)
-- Tuesday, May 12th in person and on [Zoom](https://us02web.zoom.us/j/131116407?pwd=OFkwZzZWMVhDdlhMTU91K2lOVkQvZz09)
-- Tuesday, June 9th in person and on [Zoom](https://us02web.zoom.us/j/131116407?pwd=OFkwZzZWMVhDdlhMTU91K2lOVkQvZz09)
-- Tuesday, July 14th in person and on [Zoom](https://us02web.zoom.us/j/131116407?pwd=OFkwZzZWMVhDdlhMTU91K2lOVkQvZz09)
-- Tuesday, August 11th in person and on [Zoom](https://us02web.zoom.us/j/131116407?pwd=OFkwZzZWMVhDdlhMTU91K2lOVkQvZz09)
-- Tuesday, September 8th in person and on [Zoom](https://us02web.zoom.us/j/131116407?pwd=OFkwZzZWMVhDdlhMTU91K2lOVkQvZz09)
-- Tuesday, October 13th in person and on [Zoom](https://us02web.zoom.us/j/131116407?pwd=OFkwZzZWMVhDdlhMTU91K2lOVkQvZz09)
-- Tuesday, November 10th in person and on [Zoom](https://us02web.zoom.us/j/131116407?pwd=OFkwZzZWMVhDdlhMTU91K2lOVkQvZz09)
-- Tuesday, December 8th in person and on [Zoom](https://us02web.zoom.us/j/131116407?pwd=OFkwZzZWMVhDdlhMTU91K2lOVkQvZz09)
+- Tuesday, March 10th in person and on [Zoom](https://meet.korte.co/BELUG)
+- Tuesday, April 14th in person and on [Zoom](https://meet.korte.co/BELUG)
+- Tuesday, May 12th in person and on [Zoom](https://meet.korte.co/BELUG)
+- Tuesday, June 9th in person and on [Zoom](https://meet.korte.co/BELUG)
+- Tuesday, July 14th in person and on [Zoom](https://meet.korte.co/BELUG)
+- Tuesday, August 11th in person and on [Zoom](https://meet.korte.co/BELUG)
+- Tuesday, September 8th in person and on [Zoom](https://meet.korte.co/BELUG)
+- Tuesday, October 13th in person and on [Zoom](https://meet.korte.co/BELUG)
+- Tuesday, November 10th in person and on [Zoom](https://meet.korte.co/BELUG)
+- Tuesday, December 8th in person and on [Zoom](https://meet.korte.co/BELUG)
 
 
 [North Bellevue Community Center](https://parks.bellevuewa.gov/community-centers/north-bellevue-community-center)  
